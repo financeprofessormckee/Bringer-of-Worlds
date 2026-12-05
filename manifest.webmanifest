@@ -1,0 +1,17 @@
+{
+  "name": "Bringer of Worlds",
+  "short_name": "Bringer of Worlds",
+  "description": "Idle strategy: spend 30 commands, then see what your civilization can sustain.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111e23",
+  "theme_color": "#111e23",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
