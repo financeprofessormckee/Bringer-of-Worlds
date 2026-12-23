@@ -1,0 +1,344 @@
+{
+  "version": 14,
+  "prestige": 8,
+  "upgrades": {
+    "foundation": 3,
+    "industry": 3,
+    "discovery": 3
+  },
+  "civilization": 3,
+  "lastSaved": 1767279090000,
+  "seed": 2037241344,
+  "lastRun": {
+    "civilization": 1,
+    "elapsed": 3960,
+    "commandsSpent": 30,
+    "actions": {
+      "farm": 0,
+      "mine": 4,
+      "solar": 10,
+      "greenhouse": 8,
+      "geothermal": 0,
+      "smelter": 1,
+      "factory": 1,
+      "workshop": 0,
+      "lab": 2,
+      "recycler": 0,
+      "cultivation": 1,
+      "reclamation": 0,
+      "survey": 0,
+      "guilds": 0,
+      "academy": 0,
+      "efficiency": 0,
+      "settlementKit": 0,
+      "industrialDistrict": 0,
+      "researchCampus": 0,
+      "charter": 1
+    },
+    "inheritedResearch": null,
+    "inheritedSecond": null,
+    "charter": true,
+    "output": {
+      "food": 24.2,
+      "minerals": 3.8,
+      "energy": 5.7,
+      "alloys": 0.10000000000000003,
+      "goods": 0.04000000000000001,
+      "science": 0.24
+    },
+    "contributions": {
+      "food": 24.2,
+      "minerals": 3.8,
+      "energy": 5.7,
+      "alloys": 0.40000000000000013,
+      "goods": 0.4000000000000001,
+      "science": 4.8
+    },
+    "score": 49.125,
+    "points": 7,
+    "shortages": [],
+    "site": "plain",
+    "feats": [
+      "firstLegacy",
+      "productionLine",
+      "firstScience",
+      "threePaths",
+      "founders",
+      "leanCharter",
+      "balancedLedger"
+    ],
+    "bonuses": {
+      "feats": 10,
+      "site": 0
+    }
+  },
+  "unlocks": {
+    "settlementKits": false,
+    "industrialDistricts": false,
+    "inheritedTechnology": false,
+    "researchCampus": false,
+    "masterPlanners": false,
+    "deepArchive": false
+  },
+  "inheritedResearch": null,
+  "inheritedSecond": null,
+  "settlementComplete": true,
+  "charterCivilization": 1,
+  "feats": {
+    "firstLegacy": true,
+    "productionLine": true,
+    "firstScience": true,
+    "threePaths": true,
+    "founders": true,
+    "leanCharter": true,
+    "pragmatists": false,
+    "masterBuilder": false,
+    "balancedLedger": true,
+    "pioneer": false,
+    "flourishing": false,
+    "goldenAge": false,
+    "swiftCharter": false,
+    "openDoors": false,
+    "deepHeat": false,
+    "enlightened": false
+  },
+  "records": {
+    "bestScore": 49.125,
+    "bestPoints": 7,
+    "fastestCharter": 3960,
+    "mostStructures": 29,
+    "sites": [
+      "plain"
+    ]
+  },
+  "colonies": [
+    "plain"
+  ],
+  "colonyDistricts": {},
+  "planetaryComplete": true,
+  "planetaryRecords": {
+    "bestScore": 327.25000000000006,
+    "bestPoints": 12,
+    "fastestUnion": 6060,
+    "planets": [
+      "standard"
+    ]
+  },
+  "lastPlanetaryRun": {
+    "civilization": 2,
+    "elapsed": 6060,
+    "regions": 7,
+    "union": true,
+    "output": {
+      "food": 13,
+      "minerals": 60,
+      "energy": 0,
+      "alloys": 2,
+      "goods": 0.4,
+      "science": 1.25
+    },
+    "score": 327.25000000000006,
+    "points": 12,
+    "planet": "standard",
+    "feats": [
+      "newWorld",
+      "unitedWorld",
+      "leanUnion",
+      "localPower"
+    ],
+    "featPoints": 9
+  },
+  "planetaryFeats": {
+    "newWorld": true,
+    "unitedWorld": true,
+    "swiftUnion": false,
+    "leanUnion": true,
+    "thinkingPlanet": false,
+    "thrivingWorld": false,
+    "localPower": true,
+    "wiredWorld": false,
+    "planetaryNews": false,
+    "manyWorlds": false
+  },
+  "planetaryUnlocks": {
+    "orbitalCharts": false,
+    "unionDrafters": false,
+    "supplyFleet": false,
+    "denseZoning": false
+  },
+  "planetaryInherited": null,
+  "unitedPlanets": [
+    "standard"
+  ],
+  "homeWorld": {
+    "planet": "standard",
+    "score": 327.25000000000006,
+    "output": {
+      "food": 13,
+      "minerals": 60,
+      "energy": 0,
+      "alloys": 2,
+      "goods": 0.4,
+      "science": 1.25
+    }
+  },
+  "templates": {},
+  "systemComplete": false,
+  "systemRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestCompact": null
+  },
+  "lastSystemRun": null,
+  "systemFeats": {
+    "newSystem": false,
+    "compactSigned": false,
+    "swiftCompact": false,
+    "leanCompact": false,
+    "thinkingSystem": false,
+    "thrivingSystem": false,
+    "everyTonneHome": false,
+    "darkSkies": false,
+    "systemNews": false,
+    "sharedHeritage": false
+  },
+  "systemUnlocks": {
+    "starCharts": false,
+    "compactEnvoys": false,
+    "supplyConvoy": false,
+    "orbitalHabitats": false
+  },
+  "systemInherited": null,
+  "homeSystem": null,
+  "doctrines": [],
+  "interstellarComplete": false,
+  "interstellarRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestConcord": null
+  },
+  "lastInterstellarRun": null,
+  "interstellarFeats": {
+    "newCluster": false,
+    "concordSigned": false,
+    "swiftConcord": false,
+    "threeFigures": false,
+    "bothAscendants": false,
+    "bothStructures": false,
+    "farLight": false,
+    "everyStar": false,
+    "clearLanes": false,
+    "clusterNews": false
+  },
+  "interstellarUnlocks": {
+    "laneCharts": false,
+    "concordEnvoys": false,
+    "supplyConvoy": false,
+    "deepColonies": false
+  },
+  "vignettes": [
+    "enterSettlement",
+    "enterPlanetary",
+    "enterSystem"
+  ],
+  "stage": "system",
+  "resources": {
+    "food": 26892.5,
+    "minerals": 3361.8076495716323,
+    "energy": 0,
+    "alloys": 2540,
+    "goods": 1383,
+    "science": 590.625
+  },
+  "commands": 9,
+  "elapsed": 270,
+  "phases": [
+    3.368670529757662,
+    2.59549256434051,
+    3.6597585035173115,
+    1.7823793667292127,
+    0.3733604969690469,
+    3.8771945133770327,
+    3.2054021836499884
+  ],
+  "facilities": [
+    {
+      "domes": 1,
+      "extraction": 0,
+      "solar": 0,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 0,
+      "solar": 1,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 0,
+      "solar": 1,
+      "fusion": 0,
+      "foundry": 1,
+      "station": 1,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 0,
+      "solar": 0,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 1,
+      "solar": 0,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 0,
+      "solar": 0,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    },
+    {
+      "domes": 0,
+      "extraction": 0,
+      "solar": 0,
+      "fusion": 0,
+      "foundry": 0,
+      "station": 0,
+      "spaceport": 0
+    }
+  ],
+  "research": {
+    "fusion": false,
+    "massDrivers": false,
+    "deepSpace": false,
+    "advancedFoundry": false
+  },
+  "compactAt": null,
+  "dispatch": {
+    "pending": [
+      "flare"
+    ],
+    "nextAt": 394.0575294289738,
+    "arrived": 1,
+    "answered": 0
+  }
+}
