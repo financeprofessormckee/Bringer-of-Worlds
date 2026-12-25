@@ -1,0 +1,348 @@
+{
+  "version": 14,
+  "prestige": 54,
+  "upgrades": {
+    "foundation": 3,
+    "industry": 3,
+    "discovery": 3
+  },
+  "civilization": 4,
+  "lastSaved": 1767280890000,
+  "seed": 2037241344,
+  "lastRun": {
+    "civilization": 1,
+    "elapsed": 3960,
+    "commandsSpent": 30,
+    "actions": {
+      "farm": 0,
+      "mine": 4,
+      "solar": 10,
+      "greenhouse": 8,
+      "geothermal": 0,
+      "smelter": 1,
+      "factory": 1,
+      "workshop": 0,
+      "lab": 2,
+      "recycler": 0,
+      "cultivation": 1,
+      "reclamation": 0,
+      "survey": 0,
+      "guilds": 0,
+      "academy": 0,
+      "efficiency": 0,
+      "settlementKit": 0,
+      "industrialDistrict": 0,
+      "researchCampus": 0,
+      "charter": 1
+    },
+    "inheritedResearch": null,
+    "inheritedSecond": null,
+    "charter": true,
+    "output": {
+      "food": 24.2,
+      "minerals": 3.8,
+      "energy": 5.7,
+      "alloys": 0.10000000000000003,
+      "goods": 0.04000000000000001,
+      "science": 0.24
+    },
+    "contributions": {
+      "food": 24.2,
+      "minerals": 3.8,
+      "energy": 5.7,
+      "alloys": 0.40000000000000013,
+      "goods": 0.4000000000000001,
+      "science": 4.8
+    },
+    "score": 49.125,
+    "points": 7,
+    "shortages": [],
+    "site": "plain",
+    "feats": [
+      "firstLegacy",
+      "productionLine",
+      "firstScience",
+      "threePaths",
+      "founders",
+      "leanCharter",
+      "balancedLedger"
+    ],
+    "bonuses": {
+      "feats": 10,
+      "site": 0
+    }
+  },
+  "unlocks": {
+    "settlementKits": false,
+    "industrialDistricts": false,
+    "inheritedTechnology": false,
+    "researchCampus": false,
+    "masterPlanners": false,
+    "deepArchive": false
+  },
+  "inheritedResearch": null,
+  "inheritedSecond": null,
+  "settlementComplete": true,
+  "charterCivilization": 1,
+  "feats": {
+    "firstLegacy": true,
+    "productionLine": true,
+    "firstScience": true,
+    "threePaths": true,
+    "founders": true,
+    "leanCharter": true,
+    "pragmatists": false,
+    "masterBuilder": false,
+    "balancedLedger": true,
+    "pioneer": false,
+    "flourishing": false,
+    "goldenAge": false,
+    "swiftCharter": false,
+    "openDoors": false,
+    "deepHeat": false,
+    "enlightened": false
+  },
+  "records": {
+    "bestScore": 49.125,
+    "bestPoints": 7,
+    "fastestCharter": 3960,
+    "mostStructures": 29,
+    "sites": [
+      "plain"
+    ]
+  },
+  "colonies": [
+    "plain"
+  ],
+  "colonyDistricts": {},
+  "planetaryComplete": true,
+  "planetaryRecords": {
+    "bestScore": 327.25000000000006,
+    "bestPoints": 12,
+    "fastestUnion": 6060,
+    "planets": [
+      "standard"
+    ]
+  },
+  "lastPlanetaryRun": {
+    "civilization": 2,
+    "elapsed": 6060,
+    "regions": 7,
+    "union": true,
+    "output": {
+      "food": 13,
+      "minerals": 60,
+      "energy": 0,
+      "alloys": 2,
+      "goods": 0.4,
+      "science": 1.25
+    },
+    "score": 327.25000000000006,
+    "points": 12,
+    "planet": "standard",
+    "feats": [
+      "newWorld",
+      "unitedWorld",
+      "leanUnion",
+      "localPower"
+    ],
+    "featPoints": 9
+  },
+  "planetaryFeats": {
+    "newWorld": true,
+    "unitedWorld": true,
+    "swiftUnion": false,
+    "leanUnion": true,
+    "thinkingPlanet": false,
+    "thrivingWorld": false,
+    "localPower": true,
+    "wiredWorld": false,
+    "planetaryNews": false,
+    "manyWorlds": false
+  },
+  "planetaryUnlocks": {
+    "orbitalCharts": false,
+    "unionDrafters": false,
+    "supplyFleet": false,
+    "denseZoning": false
+  },
+  "planetaryInherited": null,
+  "unitedPlanets": [
+    "standard"
+  ],
+  "homeWorld": {
+    "planet": "standard",
+    "score": 327.25000000000006,
+    "output": {
+      "food": 13,
+      "minerals": 60,
+      "energy": 0,
+      "alloys": 2,
+      "goods": 0.4,
+      "science": 1.25
+    }
+  },
+  "templates": {},
+  "systemComplete": true,
+  "systemRecords": {
+    "bestScore": 3600.5039144227126,
+    "bestPoints": 37,
+    "fastestCompact": 1150
+  },
+  "lastSystemRun": {
+    "civilization": 3,
+    "elapsed": 1150,
+    "worlds": 7,
+    "compact": true,
+    "output": {
+      "food": 140.00000000000003,
+      "minerals": 165.29115794099442,
+      "energy": 548.1093265708647,
+      "alloys": 32.55306466792049,
+      "goods": 17.099999999999987,
+      "science": 30.1875
+    },
+    "score": 3600.5039144227126,
+    "points": 37,
+    "feats": [
+      "newSystem",
+      "compactSigned",
+      "swiftCompact",
+      "leanCompact"
+    ],
+    "featPoints": 9
+  },
+  "systemFeats": {
+    "newSystem": true,
+    "compactSigned": true,
+    "swiftCompact": true,
+    "leanCompact": true,
+    "thinkingSystem": false,
+    "thrivingSystem": false,
+    "everyTonneHome": false,
+    "darkSkies": false,
+    "systemNews": false,
+    "sharedHeritage": false
+  },
+  "systemUnlocks": {
+    "starCharts": false,
+    "compactEnvoys": false,
+    "supplyConvoy": false,
+    "orbitalHabitats": false
+  },
+  "systemInherited": null,
+  "homeSystem": {
+    "score": 3600.5039144227126,
+    "output": {
+      "food": 140.00000000000003,
+      "minerals": 165.29115794099442,
+      "energy": 548.1093265708647,
+      "alloys": 32.55306466792049,
+      "goods": 17.099999999999987,
+      "science": 30.1875
+    }
+  },
+  "doctrines": [
+    "academy"
+  ],
+  "interstellarComplete": false,
+  "interstellarRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestConcord": null
+  },
+  "lastInterstellarRun": null,
+  "interstellarFeats": {
+    "newCluster": false,
+    "concordSigned": false,
+    "swiftConcord": false,
+    "threeFigures": false,
+    "bothAscendants": false,
+    "bothStructures": false,
+    "farLight": false,
+    "everyStar": false,
+    "clearLanes": false,
+    "clusterNews": false
+  },
+  "interstellarUnlocks": {
+    "laneCharts": false,
+    "concordEnvoys": false,
+    "supplyConvoy": false,
+    "deepColonies": false
+  },
+  "vignettes": [
+    "enterSettlement",
+    "enterPlanetary",
+    "enterSystem",
+    "enterInterstellar"
+  ],
+  "stage": "interstellar",
+  "resources": {
+    "food": 322029.9933572052,
+    "minerals": 192175.44892805233,
+    "energy": 0,
+    "alloys": 29948.81949448685,
+    "goods": 15731.999999999989,
+    "science": 48601.875
+  },
+  "commands": 15,
+  "elapsed": 920,
+  "stellarColonies": [
+    {
+      "star": 1,
+      "origin": 0,
+      "kind": "quarry",
+      "tier": 1,
+      "onlineAt": 372.1110255092798
+    },
+    {
+      "star": 2,
+      "origin": 0,
+      "kind": "granary",
+      "tier": 1,
+      "onlineAt": 384.8528137423857
+    },
+    {
+      "star": 3,
+      "origin": 1,
+      "kind": "port",
+      "tier": 1,
+      "onlineAt": 989.4427190999916
+    }
+  ],
+  "lanes": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "structures": {
+    "dyson": null,
+    "gate": null
+  },
+  "research": {
+    "fusionTorch": false,
+    "longLanes": false,
+    "selfBuildingYards": false,
+    "laneBeacons": false
+  },
+  "concordAt": null,
+  "dispatch": {
+    "pending": [
+      "beacon",
+      "berths",
+      "iceCrate"
+    ],
+    "nextAt": 1082.9337955545634,
+    "arrived": 3,
+    "answered": 0
+  }
+}

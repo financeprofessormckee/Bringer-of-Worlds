@@ -48,7 +48,19 @@ the page and receives the usual visitor information, such as your IP address. Se
 ## What is in this repository
 
 The game runs from `index.html`. The repository also includes the `soundtrack/` folder,
-the game icon, a share image and the web app manifest.
+the game icon, a share image, the web app manifest and the `tests/` folder.
+
+## Tests
+
+The tests in `tests/` check saves, imports and time away in all four stages. They need
+a current version of [Node.js](https://nodejs.org/) and nothing else:
+
+```
+node tests/save-tests.cjs
+```
+
+They open the real `index.html` and use its buttons, notices and save files. A check marked
+"todo" is a known bug with an open issue.
 
 ## Playing, modding and sharing
 
