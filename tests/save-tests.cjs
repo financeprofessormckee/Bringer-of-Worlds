@@ -126,9 +126,7 @@ for (const stage of STAGES) {
 }
 
 for (const stage of STAGES) {
-  // Issue #4: only the settlement does this today. Remove `todo` once the other three do.
-  const todo = stage === 'settlement' ? false : 'issue #4';
-  test(`${stage}: importing over a game in the same stage shows the time-away notice for the new save`, { todo }, async () => {
+  test(`${stage}: importing over a game in the same stage shows the time-away notice for the new save`, async () => {
     const opened = holding(saves[stage]);
     opened.wait(HOUR);
     const expected = (await opened.open()).notice;
