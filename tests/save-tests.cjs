@@ -1,8 +1,8 @@
 'use strict';
 // Saves, imports and time away, in all four stages. Run with: node tests/save-tests.cjs
 //
-// saves/ holds one civilization exported from each stage. They come from one campaign played
-// through the game's own buttons, once in the version 14 build and once in the version 15 build.
+// Each stage has a fixture from a campaign played through the game's own buttons,
+// once in version 14 and once in version 15. The extra-command fixture is separate.
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -65,6 +65,72 @@ test('an import replaces the game only after the player confirms', async () => {
   assert.equal(page.asking, true);
   await page.answer(false);
   assert.equal(device.saveText, before);
+});
+
+// This v15 settlement earned 104 points from 20 farm-only runs, bought an extra
+// command and built 30 farms. It has the starter farm and one command left.
+const extra = read('v15', 'extra-command');
+
+test('the starter farm and 30 more can be imported with one command left', async () => {
+  const device = newDeviceAt(extra);
+  await importInto(await device.open(), extra);
+  assert.equal(device.save.extraCommands, 1);
+  assert.equal(device.save.buildings.farm, 31);
+  assert.equal(device.save.commands, 1);
+});
+
+async function lastFarm() {
+  const device = holding(extra);
+  device.wait(5 * HOUR); // enough minerals for the last farm
+  const page = await device.open();
+  await page.press('[data-build="farm"]');
+  const file = await page.export();
+  const saved = JSON.parse(file.text);
+  assert.equal(saved.actions.farm, 31);
+  assert.equal(saved.buildings.farm, 32);
+  assert.equal(saved.commands, 0);
+
+  return file.text;
+}
+
+test('the settlement can reload the last farm on startup', { todo: '#11' }, async () => {
+  const text = await lastFarm();
+  const device = holding(text);
+  const page = await device.open();
+  assert.equal(page.warning, null);
+  assert.deepEqual(JSON.parse((await page.export()).text), JSON.parse(text));
+});
+
+test('a farm bought with the extra command survives export and import', { todo: '#11' }, async () => {
+  const text = await lastFarm();
+  const other = newDeviceAt(text);
+  await importInto(await other.open(), text);
+  assert.deepEqual(other.save, JSON.parse(text));
+});
+
+test('a confirmed import from another stage saves before reloading', async () => {
+  const device = holding(saves.settlement);
+  const page = await device.open();
+  await page.choose(saves.planetary);
+  assert.equal(page.asking, true);
+  await page.answer(true);
+  assert.equal(page.reloading, true);
+  assert.equal(device.save.stage, 'planetary');
+  assert.equal((await device.open()).warning, null);
+});
+
+test('an import from another stage stays on the page if storage fills up', { todo: '#12' }, async () => {
+  const device = holding(saves.settlement);
+  const page = await device.open();
+  const before = device.saveText;
+  await page.choose(saves.planetary);
+  assert.equal(page.asking, true);
+  device.full = true;
+  await page.answer(true);
+
+  assert.equal(device.saveText, before);
+  assert.equal(page.reloading, false);
+  assert.match(page.warning || page.text('toast'), /could not save/i);
 });
 
 // ---------- Time away ----------

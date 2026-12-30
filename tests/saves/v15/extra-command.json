@@ -1,0 +1,282 @@
+{
+  "version": 15,
+  "prestige": 4,
+  "extraCommands": 1,
+  "upgrades": {
+    "foundation": 0,
+    "industry": 0,
+    "discovery": 0
+  },
+  "civilization": 21,
+  "lastSaved": 1769061780000,
+  "seed": 2037241344,
+  "lastRun": {
+    "civilization": 20,
+    "elapsed": 85380,
+    "commandsSpent": 30,
+    "actions": {
+      "farm": 30,
+      "mine": 0,
+      "solar": 0,
+      "greenhouse": 0,
+      "geothermal": 0,
+      "smelter": 0,
+      "factory": 0,
+      "workshop": 0,
+      "lab": 0,
+      "recycler": 0,
+      "cultivation": 0,
+      "reclamation": 0,
+      "survey": 0,
+      "guilds": 0,
+      "academy": 0,
+      "efficiency": 0,
+      "settlementKit": 0,
+      "industrialDistrict": 0,
+      "researchCampus": 0,
+      "charter": 0
+    },
+    "inheritedResearch": null,
+    "inheritedSecond": null,
+    "charter": false,
+    "output": {
+      "food": 31,
+      "minerals": 1,
+      "energy": 1.5,
+      "alloys": 0,
+      "goods": 0,
+      "science": 0
+    },
+    "contributions": {
+      "food": 31,
+      "minerals": 1,
+      "energy": 0,
+      "alloys": 0,
+      "goods": 0,
+      "science": 0
+    },
+    "score": 32,
+    "points": 5,
+    "shortages": [],
+    "site": "plain",
+    "feats": [],
+    "bonuses": {
+      "feats": 0,
+      "site": 0
+    }
+  },
+  "unlocks": {
+    "settlementKits": false,
+    "industrialDistricts": false,
+    "inheritedTechnology": false,
+    "researchCampus": false,
+    "masterPlanners": false,
+    "deepArchive": false
+  },
+  "inheritedResearch": null,
+  "inheritedSecond": null,
+  "settlementComplete": false,
+  "charterCivilization": null,
+  "feats": {
+    "firstLegacy": true,
+    "productionLine": false,
+    "firstScience": false,
+    "threePaths": false,
+    "founders": false,
+    "leanCharter": false,
+    "pragmatists": true,
+    "masterBuilder": false,
+    "balancedLedger": true,
+    "pioneer": false,
+    "flourishing": false,
+    "goldenAge": false,
+    "swiftCharter": false,
+    "openDoors": false,
+    "deepHeat": false,
+    "enlightened": false
+  },
+  "records": {
+    "bestScore": 32,
+    "bestPoints": 5,
+    "fastestCharter": null,
+    "mostStructures": 33,
+    "sites": [
+      "plain"
+    ]
+  },
+  "colonies": [],
+  "colonyDistricts": {},
+  "planetaryComplete": false,
+  "planetaryRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestUnion": null,
+    "planets": []
+  },
+  "lastPlanetaryRun": null,
+  "planetaryFeats": {
+    "newWorld": false,
+    "unitedWorld": false,
+    "swiftUnion": false,
+    "leanUnion": false,
+    "thinkingPlanet": false,
+    "thrivingWorld": false,
+    "localPower": false,
+    "wiredWorld": false,
+    "planetaryNews": false,
+    "manyWorlds": false
+  },
+  "planetaryUnlocks": {
+    "orbitalCharts": false,
+    "unionDrafters": false,
+    "supplyFleet": false,
+    "denseZoning": false
+  },
+  "planetaryInherited": null,
+  "unitedPlanets": [],
+  "homeWorld": null,
+  "templates": {},
+  "systemComplete": false,
+  "systemRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestCompact": null
+  },
+  "lastSystemRun": null,
+  "systemFeats": {
+    "newSystem": false,
+    "compactSigned": false,
+    "swiftCompact": false,
+    "leanCompact": false,
+    "thinkingSystem": false,
+    "thrivingSystem": false,
+    "everyTonneHome": false,
+    "darkSkies": false,
+    "systemNews": false,
+    "sharedHeritage": false
+  },
+  "systemUnlocks": {
+    "starCharts": false,
+    "compactEnvoys": false,
+    "supplyConvoy": false,
+    "orbitalHabitats": false
+  },
+  "systemTrack": {
+    "freightGuild": 0,
+    "foundryMasters": 0,
+    "compactDelegates": 0
+  },
+  "systemInherited": null,
+  "homeSystem": null,
+  "doctrines": [],
+  "interstellarComplete": false,
+  "interstellarRecords": {
+    "bestScore": 0,
+    "bestPoints": 0,
+    "fastestConcord": null
+  },
+  "lastInterstellarRun": null,
+  "interstellarFeats": {
+    "newCluster": false,
+    "concordSigned": false,
+    "swiftConcord": false,
+    "threeFigures": false,
+    "bothAscendants": false,
+    "bothStructures": false,
+    "farLight": false,
+    "everyStar": false,
+    "clearLanes": false,
+    "clusterNews": false
+  },
+  "interstellarUnlocks": {
+    "laneCharts": false,
+    "concordEnvoys": false,
+    "supplyConvoy": false,
+    "deepColonies": false
+  },
+  "vignettes": [
+    "enterSettlement"
+  ],
+  "stage": "settlement",
+  "resources": {
+    "food": 2185120,
+    "minerals": 5966,
+    "energy": 128100,
+    "alloys": 0,
+    "goods": 0,
+    "science": 0
+  },
+  "buildings": {
+    "farm": 31,
+    "mine": 1,
+    "solar": 1,
+    "greenhouse": 0,
+    "geothermal": 0,
+    "smelter": 0,
+    "factory": 0,
+    "workshop": 0,
+    "lab": 0,
+    "recycler": 0
+  },
+  "enabled": {
+    "farm": true,
+    "mine": true,
+    "solar": true,
+    "greenhouse": true,
+    "geothermal": true,
+    "smelter": true,
+    "factory": true,
+    "workshop": true,
+    "lab": true,
+    "recycler": true
+  },
+  "research": {
+    "cultivation": false,
+    "reclamation": false,
+    "survey": false,
+    "guilds": false,
+    "academy": false,
+    "efficiency": false
+  },
+  "commands": 1,
+  "elapsed": 85380,
+  "actions": {
+    "farm": 30,
+    "mine": 0,
+    "solar": 0,
+    "greenhouse": 0,
+    "geothermal": 0,
+    "smelter": 0,
+    "factory": 0,
+    "workshop": 0,
+    "lab": 0,
+    "recycler": 0,
+    "cultivation": 0,
+    "reclamation": 0,
+    "survey": 0,
+    "guilds": 0,
+    "academy": 0,
+    "efficiency": 0,
+    "settlementKit": 0,
+    "industrialDistrict": 0,
+    "researchCampus": 0,
+    "charter": 0
+  },
+  "siteOptions": [
+    "caldera",
+    "frost",
+    "saltFlats"
+  ],
+  "site": "plain",
+  "dispatch": {
+    "pending": [
+      "festival",
+      "caravan",
+      "archive"
+    ],
+    "nextAt": 1038.3418658282608,
+    "arrived": 3,
+    "answered": 0
+  },
+  "charterAt": null
+}
