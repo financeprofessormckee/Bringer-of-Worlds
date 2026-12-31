@@ -93,7 +93,7 @@ async function lastFarm() {
   return file.text;
 }
 
-test('the settlement can reload the last farm on startup', { todo: '#11' }, async () => {
+test('the settlement can reload the last farm on startup', async () => {
   const text = await lastFarm();
   const device = holding(text);
   const page = await device.open();
@@ -101,7 +101,7 @@ test('the settlement can reload the last farm on startup', { todo: '#11' }, asyn
   assert.deepEqual(JSON.parse((await page.export()).text), JSON.parse(text));
 });
 
-test('a farm bought with the extra command survives export and import', { todo: '#11' }, async () => {
+test('a farm bought with the extra command survives export and import', async () => {
   const text = await lastFarm();
   const other = newDeviceAt(text);
   await importInto(await other.open(), text);
@@ -119,7 +119,7 @@ test('a confirmed import from another stage saves before reloading', async () =>
   assert.equal((await device.open()).warning, null);
 });
 
-test('an import from another stage stays on the page if storage fills up', { todo: '#12' }, async () => {
+test('an import from another stage stays on the page if storage fills up', async () => {
   const device = holding(saves.settlement);
   const page = await device.open();
   const before = device.saveText;
